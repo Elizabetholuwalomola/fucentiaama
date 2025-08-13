@@ -1,0 +1,673 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fucentia - Autonomous Refineries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+  background-color: var(--color-bg-primary);
+  padding-top: 11px;
+  padding-bottom: 11px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img {
+  width: 118px;
+  height: 50px;
+  display: block;
+}
+.main-nav {
+  display: none;
+}
+.main-nav ul {
+  display: flex;
+  gap: 32px;
+}
+.main-nav a {
+  font-size: 18px;
+  line-height: 27px;
+}
+.header-actions {
+  display: none;
+}
+.mobile-nav-toggle {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+.mobile-nav-toggle span {
+  width: 25px;
+  height: 3px;
+  background-color: var(--color-text-primary);
+  border-radius: 2px;
+}
+@media (min-width: 1200px) {
+  .main-nav, .header-actions {
+    display: block;
+  }
+  .mobile-nav-toggle {
+    display: none;
+  }
+}
+
+/* CSS for section section:hero */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 80px;
+}
+.hero-title {
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -0.84px;
+}
+.hero-description {
+  font-size: 20px;
+  line-height: 30px;
+}
+.hero-image-wrapper {
+  line-height: 0;
+}
+.hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+@media (min-width: 992px) {
+  .hero-content {
+    flex-direction: row;
+    gap: 80px;
+  }
+  .hero-text-content {
+    flex: 0 0 47%;
+  }
+  .hero-description-content {
+    flex: 1;
+    padding-top: 10px;
+  }
+  .hero-title {
+    font-size: 84px;
+    line-height: 84px;
+  }
+}
+
+/* CSS for section section:about */
+.about-heading {
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -0.6px;
+}
+.about-text {
+  font-size: 20px;
+  line-height: 30px;
+}
+@media (min-width: 992px) {
+  .about-heading {
+    font-size: 60px;
+    line-height: 60px;
+  }
+}
+
+/* CSS for section section:technology */
+.tech-heading {
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -0.48px;
+  margin-bottom: 80px;
+}
+.tech-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 64px 48px;
+}
+.tech-card {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.tech-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+.tech-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.tech-card h3 {
+  font-size: 32px;
+  line-height: 35.2px;
+  letter-spacing: -0.32px;
+}
+.tech-card p {
+  font-size: 18px;
+  line-height: 27px;
+}
+@media (min-width: 768px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 992px) {
+  .tech-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* CSS for section section:products */
+.products-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.products-content-wrapper h2 {
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -0.48px;
+}
+.products-content-wrapper p {
+  font-size: 20px;
+  line-height: 30px;
+}
+.rounded-image {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+.icon-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 8px;
+}
+.icon-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 27px;
+}
+.icon-list img {
+  width: 24px;
+  height: 24px;
+  margin-top: 1.5px;
+}
+
+/* CSS for section section:applications */
+.applications-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.applications-content-wrapper h2 {
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -0.48px;
+}
+.applications-content-wrapper p {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+/* CSS for section section:why-now */
+.why-now-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.why-now-content-wrapper h2 {
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -0.48px;
+}
+.why-now-content-wrapper p {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+/* CSS for section section:cta */
+.cta-heading {
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -0.6px;
+}
+.cta-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.cta-content-wrapper p {
+  font-size: 20px;
+  line-height: 30px;
+}
+.cta-actions .btn {
+  padding: 10px 24px;
+}
+@media (min-width: 992px) {
+  .two-column-layout.cta-layout {
+    align-items: flex-start;
+  }
+  .cta-heading {
+    font-size: 60px;
+    line-height: 60px;
+  }
+}
+
+/* CSS for section section:contact */
+.contact-top-content {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  margin-bottom: 80px;
+}
+.contact-heading {
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -0.6px;
+}
+.contact-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact-info-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.contact-info-item img {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+.contact-info-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact-info-text h3 {
+  font-size: 26px;
+  line-height: 28.6px;
+  letter-spacing: -0.26px;
+}
+.contact-info-text p, .contact-info-text a {
+  font-size: 18px;
+  line-height: 27px;
+}
+.contact-info-text a {
+  text-decoration: underline;
+}
+@media (min-width: 992px) {
+  .contact-top-content {
+    flex-direction: row;
+    gap: 80px;
+  }
+  .contact-heading-wrapper {
+    flex: 0 0 47%;
+  }
+  .contact-info-list {
+    flex: 1;
+  }
+  .contact-heading {
+    font-size: 60px;
+    line-height: 60px;
+  }
+}
+
+/* CSS for section section:footer */
+.site-footer {
+  background-color: var(--color-bg-secondary);
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  margin-bottom: 80px;
+}
+.footer-logo img {
+  width: 122px;
+  height: 52px;
+}
+.footer-nav ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.footer-nav a {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.footer-divider {
+  border: none;
+  border-top: 2px solid var(--color-text-primary);
+  margin: 0;
+  width: 100%;
+}
+.footer-bottom {
+  padding-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  font-size: 16px;
+  line-height: 24px;
+}
+.footer-legal-nav ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+@media (min-width: 768px) {
+  .footer-nav ul {
+    flex-direction: row;
+    gap: 32px;
+  }
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: center;
+  }
+  .footer-legal-nav ul {
+    flex-direction: row;
+    gap: 24px;
+  }
+}
+@media (min-width: 1200px) {
+  .footer-top {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+  <div class="container header-container">
+    <a href="#home" class="logo">
+      <img src="images/8971a70686c7d3ab2fedb7757f6ca5b284ddd42d.png" alt="Fucentia Logo">
+    </a>
+    <a href="#contact" class="btn btn-primary mobile-contact">Contact Us</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#applications">Applications</a></li>
+        <li><a href="#why-now">Why Now</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="#contact" class="btn btn-light">Contact Us</a>
+    </div>
+    <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+<section id="home" class="section section-bg-secondary">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text-content">
+        <h1 class="hero-title">Autonomous Refineries That Build in Space, Not on Earth</h1>
+      </div>
+      <div class="hero-description-content">
+        <p class="hero-description">Lucentia designs machines that extract, process, and convert asteroid rock, orbital debris, and lunar soil into usable fuel, parts, and infrastructure, without astronauts or Earth-based support.</p>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <img src="images/ac762c61f242de96b2315c46d08eb7d986f85dd8.png" alt="Autonomous refinery in space" class="hero-image">
+    </div>
+  </div>
+</section>
+<section id="about" class="section section-bg-primary">
+  <div class="container">
+    <div class="two-column-layout">
+      <div class="about-heading-wrapper">
+        <h2 class="about-heading">About Us</h2>
+      </div>
+      <div class="about-text-wrapper">
+        <p class="about-text">We are building the machines that will power the next era of off-world industry.<br><br>Our self-running, rotating refinery systems create their own artificial gravity, separate materials by density, and process them into valuable resources, all in space or on planetary surfaces.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="technology" class="section section-bg-secondary">
+  <div class="container">
+    <h2 class="tech-heading">Technology Stack</h2>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <img src="images/f32ca5a288768a9b063c12fd5dc3553553da7b22.png" alt="Lucentia Core AI visualization">
+        <div class="tech-card-content">
+          <h3>Lucentia Core AI</h3>
+          <p>Oversees, diagnoses, and optimizes refinery operations in real time</p>
+        </div>
+      </div>
+      <div class="tech-card">
+        <img src="images/052dd9f7a0668865e9032c3d603408c5d5bf9474.png" alt="Artificial Gravity Drum">
+        <div class="tech-card-content">
+          <h3>Artificial Gravity Drum</h3>
+          <p>Separates materials without Earth gravity</p>
+        </div>
+      </div>
+      <div class="tech-card">
+        <img src="images/f59558b67061d242ac5b972f33b542c5c4fb0203.png" alt="Thermal Processing System">
+        <div class="tech-card-content">
+          <h3>Thermal Processing System</h3>
+          <p>Melts and purifies metals, fuels, and waste</p>
+        </div>
+      </div>
+      <div class="tech-card">
+        <img src="images/641010afade7999d267ebabdccbaca768ee93ab9.png" alt="Vacuum Condensation Chamber">
+        <div class="tech-card-content">
+          <h3>Vacuum Condensation Chamber</h3>
+          <p>Turns vapor into solid usable materials</p>
+        </div>
+      </div>
+      <div class="tech-card">
+        <img src="images/e5c84c826e5ac7d1911967c1558fccd55431c337.png" alt="Autonomous Control Layer">
+        <div class="tech-card-content">
+          <h3>Autonomous Control Layer</h3>
+          <p>Full operations with minimal human intervention</p>
+        </div>
+      </div>
+      <div class="tech-card">
+        <img src="images/231b8e673f4d2f1a7f62df31110f066317c5ab19.png" alt="Modular Hardware Architecture">
+        <div class="tech-card-content">
+          <h3>Modular Hardware Architecture</h3>
+          <p>Adapts to any resource type and mission</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="products" class="section section-bg-primary">
+  <div class="container">
+    <div class="two-column-layout">
+      <div class="products-image-wrapper">
+        <img src="images/121567c3c29cd613aca411aa6ce93fc86830bdba.png" alt="Orbital refinery unit in Earth's orbit" class="rounded-image">
+      </div>
+      <div class="products-content-wrapper">
+        <h2>Products</h2>
+        <p>Our products are designed to revolutionize off-world industry. With cutting-edge technology, we enable efficient resource extraction and processing in space.</p>
+        <ul class="icon-list">
+          <li>
+            <img src="images/9213_57959.svg" alt="Orbit icon">
+            <span>Orbital Refinery Units – For operations in low Earth orbit and deep space</span>
+          </li>
+          <li>
+            <img src="images/9213_57963.svg" alt="Planet icon">
+            <span>Surface Refinery Modules – For lunar or Mars deployments</span>
+          </li>
+          <li>
+            <img src="images/9213_57967.svg" alt="Widgets icon">
+            <span>Resource Conversion Kits – Add-on modules for specific outputs</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="applications" class="section section-bg-secondary">
+  <div class="container">
+    <div class="two-column-layout reverse">
+      <div class="applications-image-wrapper">
+        <img src="images/84efdc991d55fe7a2e2f0b5e9151637c190baa44.png" alt="Space infrastructure being built" class="rounded-image">
+      </div>
+      <div class="applications-content-wrapper">
+        <h2>Applications</h2>
+        <p>Our innovative solutions enable the construction of essential infrastructure in space. From fuel depots to habitats, we are paving the way for sustainable off-world living.</p>
+        <ul class="icon-list">
+          <li>
+            <img src="images/9213_58007.svg" alt="Foundation icon">
+            <span>Space Infrastructure – Build fuel depots, satellites, and habitats in orbit</span>
+          </li>
+          <li>
+            <img src="images/9213_58011.svg" alt="Landslide icon">
+            <span>Debris to Resource – Turn space junk into usable components</span>
+          </li>
+          <li>
+            <img src="images/9213_58015.svg" alt="Globe icon">
+            <span>Planetary Industry – Process materials on the Moon and Mars</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="why-now" class="section section-bg-primary">
+  <div class="container">
+    <div class="two-column-layout">
+      <div class="why-now-image-wrapper">
+        <img src="images/f19f89f20cac9b3e6d45e8314b1a6b76d27467ad.png" alt="View of Earth from a space station window" class="rounded-image">
+      </div>
+      <div class="why-now-content-wrapper">
+        <h2>Why Now</h2>
+        <p>With launch costs plummeting, the door to space industry is wide open. Now is the moment to transform space debris into valuable resources and build sustainable infrastructures beyond Earth.</p>
+        <ul class="icon-list">
+          <li><img src="images/9213_58063.svg" alt="Rocket launch icon"><span>Launch costs are at record lows</span></li>
+          <li><img src="images/9213_58067.svg" alt="Landslide icon"><span>Space debris is at record highs</span></li>
+          <li><img src="images/9213_58071.svg" alt="Interactive space icon"><span>Deep space missions are accelerating</span></li>
+          <li><img src="images/9213_58075.svg" alt="Labs icon"><span>No one has solved long-term infrastructure without Earth support</span></li>
+          <li><img src="images/9213_58079.svg" alt="Robot icon"><span>Lucentia is built to work where humans can’t, or shouldn’t</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="cta" class="section section-bg-secondary">
+  <div class="container">
+    <div class="two-column-layout">
+      <div class="cta-heading-wrapper">
+        <h2 class="cta-heading">Let’s Build the Industrial Layer of Space</h2>
+      </div>
+      <div class="cta-content-wrapper">
+        <p>Together, we can revolutionize how we harness resources beyond Earth. Partner with us to create a sustainable future in space.</p>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-light">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="section section-bg-primary">
+  <div class="container">
+    <div class="contact-top-content">
+      <div class="contact-heading-wrapper">
+        <h2 class="contact-heading">Get in Touch</h2>
+      </div>
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <img src="images/9213_57724.svg" alt="Email icon">
+          <div class="contact-info-text">
+            <h3>Email</h3>
+            <a href="mailto:founder@lucentia.com">founder@lucentia.com</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <img src="images/9213_57729.svg" alt="Phone icon">
+          <div class="contact-info-text">
+            <h3>Let’s Talk</h3>
+            <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <img src="images/9213_57734.svg" alt="Location icon">
+          <div class="contact-info-text">
+            <h3>Where We Build</h3>
+            <p>Based in California. Building globally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-map-wrapper">
+      <img src="images/1a3c22396a2092862691112fc46b028ccf1eb073.png" alt="Stylized map showing global reach from California" class="rounded-image">
+    </div>
+  </div>
+</section>
+<footer id="footer" class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a href="#home" class="footer-logo">
+        <img src="images/8971a70686c7d3ab2fedb7757f6ca5b284ddd42d.png" alt="Fucentia Logo">
+      </a>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#technology">Technology</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#applications">Applications</a></li>
+          <li><a href="#why-now">Why Now</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p class="copyright">© 2025 Lucentia. All rights reserved.</p>
+      <nav class="footer-legal-nav">
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Settings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>

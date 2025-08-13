@@ -1,0 +1,141 @@
+:root {
+  --color-bg-primary: #0a1726;
+  --color-bg-secondary: #010101;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #010101;
+  --font-family-heading: 'Montserrat', sans-serif;
+  --font-family-body: 'Open Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-body);
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading);
+  font-weight: 700;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1408px; /* 1280px content + 64px*2 padding */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.section {
+  padding-top: 112px;
+  padding-bottom: 112px;
+}
+
+.section-bg-primary {
+  background-color: var(--color-bg-primary);
+}
+
+.section-bg-secondary {
+  background-color: var(--color-bg-secondary);
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 27px;
+  text-align: center;
+  transition: opacity 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.btn-light {
+  background-color: var(--color-text-primary);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-text-primary);
+}
+
+.two-column-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+@media (min-width: 992px) {
+  .two-column-layout {
+    flex-direction: row;
+    gap: 80px;
+    align-items: center;
+  }
+  .two-column-layout > * {
+    flex: 1;
+  }
+  .two-column-layout.reverse {
+    flex-direction: row-reverse;
+  }
+}
+.container {
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Only box it on large desktop screens */
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1650px;
+    margin: 0 auto;
+  }
+}
+/* Hide by default (desktop) */
+.mobile-contact {
+    display: none;
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* Show only on mobile */
+@media screen and (max-width: 768px) {
+    .mobile-contact {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        margin-left: auto; /* push it to the right if needed */
+    }
+}
+@media screen and (max-width: 768px) {
+    /* Hide only the mobile menu icon on mobile */
+    .mobile-nav-toggle {
+        display: none !important;
+    }
+}
